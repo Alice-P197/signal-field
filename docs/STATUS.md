@@ -1,6 +1,8 @@
 # STATUS · 信号场 / SIGNAL FIELD
 
-**最后更新**：2026-12-03 06:07 ｜ **更新者**：Claude Code
+**最后更新**：2026-12-03 06:09 ｜ **更新者**：Claude Code
+
+**上线地址**：https://alice-p197.github.io/signal-field/
 
 ---
 
@@ -8,7 +10,7 @@
 
 | 智能体 | 分支 / worktree | 正在做 | 开始时间 | 状态 |
 |---|---|---|---|---|
-| Claude Code | `main` | GitHub Pages 初版发布 | 12-03 06:07 | 进行中 |
+| Claude Code | `main` | GitHub Pages 初版发布 | 12-03 06:07 | 已完成，Pages 已上线 |
 
 ## 下一步（交接给对方照着做）
 
@@ -38,5 +40,5 @@ git push
 
 ## 上次交接
 
-- 从：Claude Code → 给：—，时间：2026-12-03 06:07
-- 交接内容：GitHub Pages 初版发布。
+- 从：Claude Code → 给：—，时间：2026-12-03 06:09
+- 交接内容：GitHub Pages 初版发布并验证（HTTP 200，标题与布局正常）。
